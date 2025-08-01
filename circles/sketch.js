@@ -13,8 +13,8 @@ function setup() {
     randomVals2[i] = [];
     for (let j = 0; j < rows; j++) {
       let startAngle = random(0, 2 * PI);
-      randomVals1[i][j] = startAngle + random(0, 2 * PI);
-      randomVals2[i][j] = startAngle +PI/random(1, 10);
+      // randomVals1[i][j] = startAngle + random(0, 2 * PI);
+      // randomVals2[i][j] = startAngle +PI/random(1, 10);
     }
   }
   
